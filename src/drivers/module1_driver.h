@@ -1,3 +1,6 @@
+﻿// Author: Alfredo Regla
+// Course: CECS 447 - Embedded Systems
+
 #ifndef MODULE1_DRIVER_H
 #define MODULE1_DRIVER_H
 // module1_driver.h
