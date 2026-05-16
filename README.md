@@ -1,9 +1,9 @@
-# CECS 447 – Project 3: Bluetooth Controlled Robot Car
+﻿# CECS 447 – Project 3: Bluetooth Controlled Robot Car
 
 **Course:** CECS 447 - Embedded Systems  
 **Project:** Project 3 – A Bluetooth Controlled Robot Car  
 **Instructor:** Min He  
-**Author:** Alfredo  
+**Author:** Alfredo Regla  
 **Institution:** California State University, Long Beach
 
 ---

@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   
 # Project Report  
 ---
@@ -16,7 +16,7 @@ Department of Computer Engineering & Computer Science
 **Team Number:** Group 7  
 **Instructor:** Min He  
 **Submission Date:**  
-**Team Members:** Alfredo  
+**Team Members:** Alfredo Regla  
 
 </div>
 ---
